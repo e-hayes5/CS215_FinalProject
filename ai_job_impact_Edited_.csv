@@ -1,0 +1,1001 @@
+﻿Productivity_Change_%,AI_Adoption_Level,Automation_Risk,Job_Role,Industry
+-10.64,High,3,Content Creator,Marketing
+19.05,Low,1,Quality Inspector,Manufacturing
+17.05,Medium,2,DevOps Engineer,IT
+-2.47,Medium,2,Teacher,Education
+7.03,High,2,Doctor,Healthcare
+-19.04,Low,2,Technician,Healthcare
+-17.94,High,2,Administrator,Education
+5.51,Low,3,Auditor,Finance
+3.71,Low,3,Professor,Education
+30.67,High,1,Nurse,Healthcare
+12.56,Medium,3,Store Manager,Retail
+26.33,High,1,Nurse,Healthcare
+27.41,High,3,Nurse,Healthcare
+-14.28,High,1,Content Creator,Marketing
+38.3,Medium,3,Professor,Education
+-17.57,Low,2,Administrator,Education
+-18.11,High,2,Teacher,Education
+16.27,High,3,Teacher,Education
+-2.61,Medium,3,Administrator,Education
+33,Medium,1,Nurse,Healthcare
+29.08,Low,2,Quality Inspector,Manufacturing
+-3.84,Low,2,Technician,Healthcare
+-4.77,Low,3,Teacher,Education
+39.86,High,3,Store Manager,Retail
+34.5,Medium,3,Accountant,Finance
+13.17,Low,3,Sales Associate,Retail
+2.07,Low,3,Administrator,Education
+-10.96,High,2,Professor,Education
+-19,High,2,DevOps Engineer,IT
+36.43,Medium,3,Teacher,Education
+-13.19,Medium,1,Content Creator,Marketing
+-5.49,Low,3,Quality Inspector,Manufacturing
+0.34,Medium,3,Quality Inspector,Manufacturing
+26.79,Medium,1,Nurse,Healthcare
+-19.45,Low,3,DevOps Engineer,IT
+9.14,Low,2,Digital Marketer,Marketing
+-0.48,Low,1,Auditor,Finance
+-14.38,Medium,1,Accountant,Finance
+17.87,High,3,Teacher,Education
+-8.29,Medium,3,Cashier,Retail
+8.2,High,2,Sales Associate,Retail
+35.7,Medium,2,Cashier,Retail
+-2.33,High,1,Professor,Education
+21.76,High,1,Data Analyst,IT
+1.52,Medium,2,DevOps Engineer,IT
+22.15,High,2,Quality Inspector,Manufacturing
+-4.63,High,2,Supervisor,Manufacturing
+-15.74,Low,2,Machine Operator,Manufacturing
+14.73,Low,3,Store Manager,Retail
+-17.67,High,1,Nurse,Healthcare
+-7.05,Low,1,Technician,Healthcare
+12.44,Low,3,Professor,Education
+-17.54,Low,2,Technician,Healthcare
+30.16,High,3,Technician,Healthcare
+-5.61,Medium,1,Digital Marketer,Marketing
+6.14,Medium,2,Quality Inspector,Manufacturing
+0.51,Medium,1,Content Creator,Marketing
+-14.13,High,1,Store Manager,Retail
+3.91,High,2,Teacher,Education
+-19.08,Low,2,Administrator,Education
+-10.22,Low,3,SEO Specialist,Marketing
+36.41,Medium,3,Content Creator,Marketing
+29.24,Low,2,SEO Specialist,Marketing
+-3.56,Low,3,Administrator,Education
+-0.86,High,1,Accountant,Finance
+21.8,Medium,2,Auditor,Finance
+-3.08,Low,3,SEO Specialist,Marketing
+2.32,Medium,3,Machine Operator,Manufacturing
+25.05,Medium,2,Professor,Education
+3.38,Medium,2,Cashier,Retail
+34.32,High,1,Data Analyst,IT
+8.95,Medium,1,Investment Analyst,Finance
+-7.24,Low,1,Software Engineer,IT
+12.75,Low,1,Teacher,Education
+32.01,Medium,2,Cashier,Retail
+22.37,Low,1,Software Engineer,IT
+2.24,High,3,Machine Operator,Manufacturing
+2.58,Medium,3,Machine Operator,Manufacturing
+6.07,Low,2,SEO Specialist,Marketing
+-12.95,High,1,Professor,Education
+2.49,Medium,3,SEO Specialist,Marketing
+38.19,High,1,Content Creator,Marketing
+-4.82,Low,3,Machine Operator,Manufacturing
+7.27,Low,3,Software Engineer,IT
+3.67,Medium,3,Nurse,Healthcare
+-6.24,Low,3,Digital Marketer,Marketing
+-3.21,High,1,Store Manager,Retail
+29.35,Medium,1,Sales Associate,Retail
+31.96,Low,2,Nurse,Healthcare
+2.6,Medium,1,Data Analyst,IT
+-3.6,Medium,3,Content Creator,Marketing
+24.99,High,1,Software Engineer,IT
+30.98,High,3,Teacher,Education
+-3.52,Medium,3,Sales Associate,Retail
+1.49,Low,2,Administrator,Education
+29.88,Low,2,Digital Marketer,Marketing
+15.4,Medium,2,Accountant,Finance
+28.3,High,1,Doctor,Healthcare
+13.29,Low,1,Store Manager,Retail
+34.63,High,1,Teacher,Education
+30.53,High,2,Store Manager,Retail
+-0.27,High,3,Nurse,Healthcare
+-12.32,Medium,3,Supervisor,Manufacturing
+8.44,Low,2,Machine Operator,Manufacturing
+0.86,Low,2,Cashier,Retail
+1.86,High,3,Accountant,Finance
+17.67,Low,1,Cashier,Retail
+24.9,Medium,1,Cashier,Retail
+7.75,Medium,3,Digital Marketer,Marketing
+30.67,Medium,2,Machine Operator,Manufacturing
+-5.45,High,2,Digital Marketer,Marketing
+-0.35,Low,1,Supervisor,Manufacturing
+27.35,Low,2,Software Engineer,IT
+5.9,Low,2,Professor,Education
+-5.34,Low,2,Software Engineer,IT
+-6.48,Medium,2,Software Engineer,IT
+33.81,Medium,3,Administrator,Education
+33.8,High,3,Software Engineer,IT
+-4.53,High,2,Content Creator,Marketing
+30.31,High,2,Investment Analyst,Finance
+-5.46,Low,2,Accountant,Finance
+8.87,High,1,Nurse,Healthcare
+-16.2,High,1,Quality Inspector,Manufacturing
+20.89,Low,2,Digital Marketer,Marketing
+29.84,Low,2,Investment Analyst,Finance
+-7.7,Low,2,Auditor,Finance
+29.68,Low,2,Supervisor,Manufacturing
+-5.86,Low,1,Investment Analyst,Finance
+20.98,High,2,Data Analyst,IT
+24.86,High,1,Accountant,Finance
+11.91,Low,2,Investment Analyst,Finance
+-11.64,Low,3,Cashier,Retail
+14.39,Medium,2,Investment Analyst,Finance
+-11.41,Low,1,Quality Inspector,Manufacturing
+12.19,Low,1,Teacher,Education
+12.39,Medium,2,Accountant,Finance
+15.91,Medium,3,Cashier,Retail
+34.51,High,2,Machine Operator,Manufacturing
+34.71,High,3,Machine Operator,Manufacturing
+32.33,Medium,3,DevOps Engineer,IT
+22.43,High,2,Software Engineer,IT
+24.19,High,1,Doctor,Healthcare
+-5.85,High,1,Machine Operator,Manufacturing
+15.48,High,3,Investment Analyst,Finance
+0.01,High,1,Quality Inspector,Manufacturing
+0.82,High,1,Data Analyst,IT
+-11.55,Medium,1,Administrator,Education
+26.83,Medium,2,Content Creator,Marketing
+-9.32,Medium,2,SEO Specialist,Marketing
+10.13,Low,1,Doctor,Healthcare
+0.96,Low,3,Machine Operator,Manufacturing
+22.84,Low,2,Cashier,Retail
+25.92,Medium,3,Sales Associate,Retail
+2.4,High,1,Data Analyst,IT
+22.96,High,2,SEO Specialist,Marketing
+-13.75,High,1,Sales Associate,Retail
+23.25,Low,2,Content Creator,Marketing
+20.09,Medium,3,DevOps Engineer,IT
+-18.41,High,2,Technician,Healthcare
+17.49,High,1,Nurse,Healthcare
+17.45,High,2,Accountant,Finance
+36.91,Medium,2,DevOps Engineer,IT
+9.09,High,1,DevOps Engineer,IT
+18.7,High,1,Administrator,Education
+20.99,Low,2,Auditor,Finance
+-15.97,High,2,Data Analyst,IT
+-19.34,High,2,Sales Associate,Retail
+-9.48,Medium,2,Software Engineer,IT
+5.32,Medium,3,Quality Inspector,Manufacturing
+-5.28,Low,2,Teacher,Education
+13.98,High,3,Cashier,Retail
+-18.13,Low,1,Nurse,Healthcare
+37.31,Medium,3,Professor,Education
+1.09,Low,3,Professor,Education
+-19.86,Low,1,Data Analyst,IT
+-14.51,High,1,Cashier,Retail
+-8.89,Low,2,Accountant,Finance
+21.54,Low,2,Cashier,Retail
+-16.9,Medium,2,Supervisor,Manufacturing
+8.39,High,1,Machine Operator,Manufacturing
+35.46,Low,1,Data Analyst,IT
+-16.71,Low,3,Auditor,Finance
+-15.38,High,1,Cashier,Retail
+12.37,Low,1,SEO Specialist,Marketing
+5.05,Low,3,SEO Specialist,Marketing
+3.04,Medium,3,Investment Analyst,Finance
+8.79,Low,3,Teacher,Education
+24.25,Medium,2,Nurse,Healthcare
+15.35,Medium,2,DevOps Engineer,IT
+20.78,Low,3,Investment Analyst,Finance
+5.05,Low,1,Supervisor,Manufacturing
+-16.1,Medium,3,Store Manager,Retail
+-6.16,Low,3,Accountant,Finance
+29.57,High,3,Store Manager,Retail
+39.69,Medium,3,Digital Marketer,Marketing
+-6.53,Low,2,Data Analyst,IT
+7.45,High,2,Sales Associate,Retail
+31.13,Medium,2,Store Manager,Retail
+-3.12,Medium,3,Content Creator,Marketing
+11.96,Medium,2,Store Manager,Retail
+-16.31,High,3,Administrator,Education
+19.73,High,1,Doctor,Healthcare
+19.51,Low,2,SEO Specialist,Marketing
+20.81,High,3,Software Engineer,IT
+7.93,High,1,Investment Analyst,Finance
+-10.35,Medium,2,Technician,Healthcare
+-14.95,High,2,Store Manager,Retail
+29.12,Low,3,Nurse,Healthcare
+0.51,High,3,Administrator,Education
+21.27,High,2,Professor,Education
+14.93,High,2,Doctor,Healthcare
+20.56,Medium,2,Content Creator,Marketing
+-18.67,Medium,1,Technician,Healthcare
+6.75,High,3,Data Analyst,IT
+31.25,Low,2,Auditor,Finance
+-15.06,Low,3,Teacher,Education
+37.79,High,3,DevOps Engineer,IT
+-1.28,High,1,Nurse,Healthcare
+19.1,High,3,Technician,Healthcare
+-10.45,High,3,Accountant,Finance
+17.57,High,1,Auditor,Finance
+27.79,Low,2,Sales Associate,Retail
+-7.97,High,2,Investment Analyst,Finance
+8.8,Low,2,Auditor,Finance
+-17.62,Low,2,Doctor,Healthcare
+9.93,Medium,1,Investment Analyst,Finance
+12.05,Low,2,Auditor,Finance
+3.82,High,3,Supervisor,Manufacturing
+-17.53,High,2,Investment Analyst,Finance
+36.17,High,2,Doctor,Healthcare
+36.84,Medium,1,Cashier,Retail
+15.85,Medium,1,Auditor,Finance
+-5.17,High,3,Supervisor,Manufacturing
+27.38,Low,1,DevOps Engineer,IT
+39.78,Low,1,SEO Specialist,Marketing
+-6.77,High,3,Store Manager,Retail
+4.95,Medium,1,Professor,Education
+10.29,Medium,1,Nurse,Healthcare
+3.73,Medium,3,Teacher,Education
+-3.39,High,3,Teacher,Education
+30.16,Low,1,DevOps Engineer,IT
+17.95,Medium,1,Digital Marketer,Marketing
+6.23,High,3,Supervisor,Manufacturing
+3.46,Medium,1,Investment Analyst,Finance
+-12.15,Medium,3,Content Creator,Marketing
+-9.81,Low,2,SEO Specialist,Marketing
+-5.08,Medium,1,Professor,Education
+2.76,High,1,Machine Operator,Manufacturing
+15.12,High,1,SEO Specialist,Marketing
+-6.13,Medium,2,Administrator,Education
+-13.8,High,1,Accountant,Finance
+37.91,High,1,Professor,Education
+14.81,Low,1,Sales Associate,Retail
+-18.2,Medium,1,Professor,Education
+-10.26,Low,3,Machine Operator,Manufacturing
+-9.37,High,1,Auditor,Finance
+-5.35,Low,3,Accountant,Finance
+35.12,Medium,3,Content Creator,Marketing
+-13.6,Medium,2,Technician,Healthcare
+32.25,High,1,DevOps Engineer,IT
+4.25,Low,1,Quality Inspector,Manufacturing
+32.67,Medium,1,Store Manager,Retail
+18.94,High,1,Store Manager,Retail
+12.91,High,2,Doctor,Healthcare
+15.22,Low,1,Auditor,Finance
+2.79,Medium,1,Teacher,Education
+-13.46,High,3,Teacher,Education
+25.89,Medium,3,Cashier,Retail
+33.88,Low,1,Supervisor,Manufacturing
+-8.33,High,3,Data Analyst,IT
+11.94,High,1,Digital Marketer,Marketing
+4.81,High,2,DevOps Engineer,IT
+-8.92,Medium,1,Software Engineer,IT
+13.01,Low,1,Administrator,Education
+27.62,High,2,Machine Operator,Manufacturing
+26.2,High,2,Data Analyst,IT
+20.29,Medium,1,Doctor,Healthcare
+-10.82,High,1,Machine Operator,Manufacturing
+-9.29,High,3,Data Analyst,IT
+-6.08,High,3,Software Engineer,IT
+21.71,High,1,Machine Operator,Manufacturing
+23.46,Low,3,Professor,Education
+-0.6,Low,1,Professor,Education
+20.18,Low,1,Cashier,Retail
+20.81,High,1,Quality Inspector,Manufacturing
+39.73,Medium,1,Administrator,Education
+25.29,High,2,Digital Marketer,Marketing
+19.89,High,1,Teacher,Education
+-10.86,Low,2,Software Engineer,IT
+17.42,Low,2,Machine Operator,Manufacturing
+-10.44,High,1,Nurse,Healthcare
+36.22,Medium,3,Auditor,Finance
+36.54,Low,3,DevOps Engineer,IT
+13.99,Low,2,Auditor,Finance
+17.68,Low,1,Nurse,Healthcare
+-15.14,Low,1,Digital Marketer,Marketing
+38.54,High,3,Accountant,Finance
+35.37,Low,1,Supervisor,Manufacturing
+29.51,High,3,Data Analyst,IT
+37.79,Medium,3,Data Analyst,IT
+18.45,High,2,SEO Specialist,Marketing
+13.87,Low,3,Store Manager,Retail
+-16.53,High,3,Store Manager,Retail
+-12.72,High,3,Investment Analyst,Finance
+39.8,Low,1,Doctor,Healthcare
+23.46,High,2,Store Manager,Retail
+-9.39,Low,2,Content Creator,Marketing
+-4.41,Low,2,Supervisor,Manufacturing
+-5.53,Low,2,Accountant,Finance
+12.88,High,3,Professor,Education
+24.24,Medium,1,Software Engineer,IT
+27.1,Low,3,Accountant,Finance
+-4.72,Medium,1,Supervisor,Manufacturing
+-6.38,Low,3,Software Engineer,IT
+10.73,Low,3,Doctor,Healthcare
+28.13,Medium,2,Administrator,Education
+7.72,Low,2,Store Manager,Retail
+4.73,Low,1,Store Manager,Retail
+10.88,Medium,3,Teacher,Education
+-7.66,High,3,SEO Specialist,Marketing
+8.7,Medium,3,Auditor,Finance
+-13.16,Low,3,Digital Marketer,Marketing
+-13.35,High,2,Teacher,Education
+6.36,High,2,Machine Operator,Manufacturing
+9.76,Low,2,Digital Marketer,Marketing
+-4.49,High,2,Supervisor,Manufacturing
+23.71,Low,3,Store Manager,Retail
+-3.84,Medium,1,Software Engineer,IT
+-7.19,Low,2,Investment Analyst,Finance
+25.49,High,3,Teacher,Education
+18.18,High,3,Digital Marketer,Marketing
+23.59,High,1,Investment Analyst,Finance
+23.98,High,2,Doctor,Healthcare
+12.32,High,1,Administrator,Education
+-19.34,Low,2,Digital Marketer,Marketing
+-1.66,Medium,2,Accountant,Finance
+15.58,High,2,Store Manager,Retail
+1.33,Medium,3,Sales Associate,Retail
+-16.11,Medium,3,Accountant,Finance
+-3.81,Medium,1,Investment Analyst,Finance
+22.46,Medium,3,Store Manager,Retail
+-6.76,Medium,2,Nurse,Healthcare
+27.14,High,2,Machine Operator,Manufacturing
+37.02,Low,3,Nurse,Healthcare
+-18.55,Medium,1,Technician,Healthcare
+-16.63,High,1,Nurse,Healthcare
+8.85,Low,2,Doctor,Healthcare
+34.23,High,1,Data Analyst,IT
+-10.47,Low,2,Auditor,Finance
+-19.2,Low,2,Sales Associate,Retail
+27.23,High,1,Data Analyst,IT
+-16.08,Medium,2,Digital Marketer,Marketing
+0.76,High,3,SEO Specialist,Marketing
+-12.32,Low,2,Accountant,Finance
+-4.39,Low,2,Supervisor,Manufacturing
+-8.11,Medium,3,Cashier,Retail
+-9.02,Medium,2,Technician,Healthcare
+13.67,Low,3,Store Manager,Retail
+27.5,Low,2,Sales Associate,Retail
+-11.54,High,2,Sales Associate,Retail
+7.61,Medium,1,Store Manager,Retail
+-16.88,Medium,3,Sales Associate,Retail
+25.41,Medium,1,DevOps Engineer,IT
+36.8,High,2,Supervisor,Manufacturing
+-14.35,Medium,3,Investment Analyst,Finance
+2.32,High,2,Administrator,Education
+-14.36,Low,2,Cashier,Retail
+3.76,Medium,2,Data Analyst,IT
+27.6,Medium,1,Software Engineer,IT
+10.42,Low,1,Professor,Education
+6.42,Low,3,Nurse,Healthcare
+-0.82,Medium,2,Sales Associate,Retail
+32.92,Low,1,Content Creator,Marketing
+33.42,Low,1,Store Manager,Retail
+12.45,Low,1,Administrator,Education
+-1.16,Low,1,Doctor,Healthcare
+-5.34,High,1,Auditor,Finance
+-8.52,Low,1,Nurse,Healthcare
+30.62,Low,3,Auditor,Finance
+21.18,Medium,2,Auditor,Finance
+30.22,Medium,1,Digital Marketer,Marketing
+4.5,Low,3,Administrator,Education
+27.31,High,1,Administrator,Education
+13.63,Low,2,Store Manager,Retail
+2.82,Medium,1,Sales Associate,Retail
+-18.37,High,3,Administrator,Education
+29.56,Medium,3,Administrator,Education
+23.6,High,1,Sales Associate,Retail
+-4.2,Low,1,Content Creator,Marketing
+24.59,High,3,Investment Analyst,Finance
+15.59,High,2,Technician,Healthcare
+-17.92,High,3,Store Manager,Retail
+-6.79,Medium,1,Nurse,Healthcare
+-16.12,Medium,1,Accountant,Finance
+26.43,Medium,1,Software Engineer,IT
+36.89,High,3,Auditor,Finance
+-12.1,Medium,1,Cashier,Retail
+37.03,High,3,Sales Associate,Retail
+16.24,Low,3,Cashier,Retail
+17.35,Low,2,DevOps Engineer,IT
+31.25,High,1,Auditor,Finance
+-6.89,High,1,Supervisor,Manufacturing
+-13.17,Low,2,Software Engineer,IT
+35.77,Medium,1,Investment Analyst,Finance
+-4.51,Medium,3,Quality Inspector,Manufacturing
+31.77,Low,3,Quality Inspector,Manufacturing
+32.3,Medium,3,Nurse,Healthcare
+-12.74,High,2,Doctor,Healthcare
+24.99,High,1,Supervisor,Manufacturing
+15.92,Medium,2,Accountant,Finance
+18.27,High,1,Sales Associate,Retail
+29.2,Medium,3,Accountant,Finance
+14.63,High,1,Professor,Education
+-15.96,Low,1,DevOps Engineer,IT
+-1.62,Medium,1,Doctor,Healthcare
+35,High,3,Investment Analyst,Finance
+21.3,Low,3,Administrator,Education
+33.41,High,1,Quality Inspector,Manufacturing
+-19.6,Low,2,Data Analyst,IT
+16.35,High,2,Accountant,Finance
+-11.57,Low,3,Professor,Education
+-17.66,Medium,3,Doctor,Healthcare
+-13.03,Medium,3,Quality Inspector,Manufacturing
+39.69,Low,1,Supervisor,Manufacturing
+3.37,Medium,3,Professor,Education
+11.94,Low,3,Doctor,Healthcare
+-4.44,Low,3,Teacher,Education
+12.69,Medium,2,Software Engineer,IT
+29.01,Medium,2,Store Manager,Retail
+-0.45,High,2,Quality Inspector,Manufacturing
+12.58,High,3,Accountant,Finance
+7.51,High,3,Auditor,Finance
+32.63,Low,3,Store Manager,Retail
+31.81,High,1,Administrator,Education
+16.35,Medium,3,Doctor,Healthcare
+4.46,Low,2,Technician,Healthcare
+-13.44,High,2,Auditor,Finance
+-5.58,Medium,3,Cashier,Retail
+35.58,Medium,2,Professor,Education
+21.55,Low,2,Store Manager,Retail
+-7.36,High,2,Supervisor,Manufacturing
+-14.61,High,3,Accountant,Finance
+-15.86,High,2,Technician,Healthcare
+-13.74,Medium,1,Accountant,Finance
+-1.63,Medium,2,Technician,Healthcare
+-15.66,High,3,Investment Analyst,Finance
+30.52,Low,3,Accountant,Finance
+-7.33,Medium,1,Investment Analyst,Finance
+-6.44,High,1,Technician,Healthcare
+-12.62,Medium,1,Sales Associate,Retail
+13.28,High,3,Auditor,Finance
+28.24,Medium,1,SEO Specialist,Marketing
+-2.94,High,1,Quality Inspector,Manufacturing
+-13.84,High,2,Cashier,Retail
+22.42,Medium,3,Investment Analyst,Finance
+-1.02,Medium,1,Data Analyst,IT
+31.99,Medium,2,Data Analyst,IT
+2.64,Low,1,Administrator,Education
+13.88,Medium,1,Store Manager,Retail
+-9.03,High,2,Doctor,Healthcare
+-13.68,High,3,Software Engineer,IT
+37.41,High,2,Supervisor,Manufacturing
+31.54,High,3,Teacher,Education
+2.27,Medium,1,Store Manager,Retail
+16.47,Low,1,Machine Operator,Manufacturing
+38.48,High,3,Supervisor,Manufacturing
+-17.42,High,1,Machine Operator,Manufacturing
+21.28,Low,3,Data Analyst,IT
+36.93,Medium,1,Investment Analyst,Finance
+23.49,High,1,Auditor,Finance
+-3.96,High,3,Accountant,Finance
+26.21,Low,2,Technician,Healthcare
+11.08,Low,2,Auditor,Finance
+38.45,Medium,1,Machine Operator,Manufacturing
+26.82,Medium,1,Professor,Education
+-6.31,Medium,2,Investment Analyst,Finance
+20.3,Low,2,Data Analyst,IT
+12.67,Medium,3,Administrator,Education
+17.18,Medium,1,Supervisor,Manufacturing
+3.29,Low,1,Cashier,Retail
+-2.57,Low,1,Quality Inspector,Manufacturing
+17.86,High,1,Professor,Education
+-5.49,High,2,Accountant,Finance
+5.97,High,2,Technician,Healthcare
+-17,Low,1,Administrator,Education
+-5.48,Low,1,Investment Analyst,Finance
+4.4,Low,2,Administrator,Education
+-15.62,High,3,Digital Marketer,Marketing
+34.47,High,3,Data Analyst,IT
+-10.3,Medium,1,Cashier,Retail
+20,High,1,Store Manager,Retail
+-19.46,High,2,Nurse,Healthcare
+-6.68,High,1,Technician,Healthcare
+-18.25,Low,3,Sales Associate,Retail
+-10.77,Medium,1,Quality Inspector,Manufacturing
+3.55,Low,3,Software Engineer,IT
+39.55,Medium,2,Nurse,Healthcare
+34.13,Medium,1,Digital Marketer,Marketing
+-17.66,Low,1,Cashier,Retail
+37.03,Medium,2,Content Creator,Marketing
+-3.05,High,3,Supervisor,Manufacturing
+25.79,Medium,2,Machine Operator,Manufacturing
+-2.26,High,1,Accountant,Finance
+36.45,High,2,Technician,Healthcare
+23.6,High,2,Content Creator,Marketing
+-3.05,Low,3,Quality Inspector,Manufacturing
+15.43,Low,1,Digital Marketer,Marketing
+32.96,Medium,1,Supervisor,Manufacturing
+18.44,Low,3,Content Creator,Marketing
+29.08,Medium,1,Nurse,Healthcare
+28.4,Low,2,Sales Associate,Retail
+-15.29,High,1,Store Manager,Retail
+15.03,High,1,Investment Analyst,Finance
+-2.21,Low,1,Supervisor,Manufacturing
+35.98,Medium,1,Machine Operator,Manufacturing
+21.68,High,3,Supervisor,Manufacturing
+-11.47,Low,2,Investment Analyst,Finance
+22.07,High,2,Data Analyst,IT
+27.17,High,3,Sales Associate,Retail
+27.85,Medium,2,Doctor,Healthcare
+22.29,High,1,Technician,Healthcare
+-1.47,Medium,3,Teacher,Education
+-12.1,Low,2,Auditor,Finance
+28.98,Medium,3,Sales Associate,Retail
+34.37,Medium,2,Software Engineer,IT
+3.44,High,2,Data Analyst,IT
+32.68,High,2,Quality Inspector,Manufacturing
+-15.67,Low,2,Data Analyst,IT
+24.01,Low,3,DevOps Engineer,IT
+-3.42,Low,1,Content Creator,Marketing
+-9.24,Low,3,Technician,Healthcare
+-8.61,Low,3,Content Creator,Marketing
+-7.68,Low,2,Cashier,Retail
+16.22,Low,2,Technician,Healthcare
+21.75,Low,1,Supervisor,Manufacturing
+22.23,Medium,2,Nurse,Healthcare
+16.6,Medium,3,Professor,Education
+-9.56,Medium,2,Sales Associate,Retail
+24.19,High,3,Accountant,Finance
+4.49,Medium,1,Nurse,Healthcare
+3.94,High,2,Store Manager,Retail
+-0.38,Medium,1,Content Creator,Marketing
+10.76,High,2,Investment Analyst,Finance
+-7.76,Medium,2,Cashier,Retail
+1.36,High,2,Investment Analyst,Finance
+-7.08,Low,1,Data Analyst,IT
+30.31,Medium,3,Doctor,Healthcare
+27.21,High,1,Administrator,Education
+11.29,Medium,2,Accountant,Finance
+12.3,Medium,3,SEO Specialist,Marketing
+27.24,Low,3,Machine Operator,Manufacturing
+18.96,High,1,Investment Analyst,Finance
+27.11,High,2,Administrator,Education
+35.63,Low,2,Investment Analyst,Finance
+-13.29,Low,3,Teacher,Education
+23.23,Low,3,Professor,Education
+35.47,High,2,Store Manager,Retail
+29.71,High,1,Doctor,Healthcare
+10.34,Medium,3,Professor,Education
+29.73,High,2,Software Engineer,IT
+31.53,Medium,2,DevOps Engineer,IT
+23.32,High,1,Store Manager,Retail
+31.78,Medium,1,Machine Operator,Manufacturing
+-10.06,Medium,3,Accountant,Finance
+-7.29,Medium,2,DevOps Engineer,IT
+13.41,Medium,3,Technician,Healthcare
+25.22,High,2,Teacher,Education
+36.71,Medium,3,Nurse,Healthcare
+3.51,High,1,Administrator,Education
+27.57,High,3,Investment Analyst,Finance
+-4.8,Low,3,SEO Specialist,Marketing
+-12.36,Low,3,Machine Operator,Manufacturing
+4.27,Low,1,SEO Specialist,Marketing
+28.21,Low,1,Supervisor,Manufacturing
+30.88,High,2,Auditor,Finance
+6.01,Medium,3,Software Engineer,IT
+-15.88,Low,3,Quality Inspector,Manufacturing
+29.88,Low,1,Digital Marketer,Marketing
+12.91,Low,3,Machine Operator,Manufacturing
+11.08,Medium,3,Investment Analyst,Finance
+3.2,High,1,Software Engineer,IT
+25.52,High,1,Store Manager,Retail
+17.94,High,1,Digital Marketer,Marketing
+15.31,Medium,1,Doctor,Healthcare
+-8.72,Medium,1,Digital Marketer,Marketing
+7.05,Medium,3,Machine Operator,Manufacturing
+18.18,High,3,Accountant,Finance
+-6.88,Low,3,Sales Associate,Retail
+29.3,Low,2,Store Manager,Retail
+-6.97,Low,2,SEO Specialist,Marketing
+29.46,Medium,2,Professor,Education
+10.85,Low,2,Software Engineer,IT
+14.6,High,2,Nurse,Healthcare
+28.08,Medium,1,Teacher,Education
+-0.91,Medium,2,Machine Operator,Manufacturing
+-19.18,Low,2,Software Engineer,IT
+-17.66,Low,1,Investment Analyst,Finance
+4.14,Medium,2,Content Creator,Marketing
+6.54,Low,2,Doctor,Healthcare
+2.75,Medium,3,Accountant,Finance
+39.74,High,2,Store Manager,Retail
+15.59,Medium,3,Quality Inspector,Manufacturing
+-13.4,Low,1,Machine Operator,Manufacturing
+18.92,Low,2,Auditor,Finance
+4.83,Low,1,Digital Marketer,Marketing
+36.92,High,2,Digital Marketer,Marketing
+21.14,Medium,3,Digital Marketer,Marketing
+15.07,High,3,Teacher,Education
+15.57,Low,1,Professor,Education
+-6.15,Low,3,Auditor,Finance
+38.57,Medium,2,DevOps Engineer,IT
+-7.03,Low,1,Doctor,Healthcare
+26.55,High,1,SEO Specialist,Marketing
+-1.64,Low,2,SEO Specialist,Marketing
+-6.24,Medium,3,Quality Inspector,Manufacturing
+11.79,Medium,2,Auditor,Finance
+-7.56,Medium,1,DevOps Engineer,IT
+1.32,Medium,3,Machine Operator,Manufacturing
+26.61,High,2,Auditor,Finance
+17.03,High,3,Administrator,Education
+32.52,High,3,Doctor,Healthcare
+5.12,Low,2,Quality Inspector,Manufacturing
+39.51,High,2,Digital Marketer,Marketing
+36.43,High,1,Investment Analyst,Finance
+21.22,High,2,SEO Specialist,Marketing
+7.24,Low,3,Software Engineer,IT
+24.17,High,2,Quality Inspector,Manufacturing
+24.5,High,2,Sales Associate,Retail
+-6.88,Low,1,Sales Associate,Retail
+14.28,Medium,3,Administrator,Education
+0.25,Low,3,Accountant,Finance
+11.32,Medium,3,Teacher,Education
+7.5,High,3,Machine Operator,Manufacturing
+-2.51,Medium,1,Store Manager,Retail
+7.98,Low,2,Cashier,Retail
+39.97,Medium,3,Machine Operator,Manufacturing
+-17.27,High,3,Store Manager,Retail
+10.08,High,3,Professor,Education
+39.78,High,1,Professor,Education
+-17.02,Low,1,DevOps Engineer,IT
+35.34,Low,1,Cashier,Retail
+13.39,Medium,1,Technician,Healthcare
+11.48,Medium,3,Technician,Healthcare
+37.69,Medium,1,Doctor,Healthcare
+-8.46,High,3,Data Analyst,IT
+-3.35,Medium,2,Digital Marketer,Marketing
+22.37,Medium,1,Administrator,Education
+0.6,High,1,Machine Operator,Manufacturing
+-10.11,Low,2,Software Engineer,IT
+8.26,High,2,Professor,Education
+-2.34,Medium,3,Teacher,Education
+31.9,Medium,3,Content Creator,Marketing
+-1.17,Low,2,DevOps Engineer,IT
+16.23,Low,3,Accountant,Finance
+-12.98,Medium,3,Cashier,Retail
+3.41,High,2,Quality Inspector,Manufacturing
+32.38,Low,1,Software Engineer,IT
+-19.35,Medium,1,Supervisor,Manufacturing
+1.69,Medium,3,Nurse,Healthcare
+27.01,Medium,2,DevOps Engineer,IT
+32.39,Medium,2,Supervisor,Manufacturing
+27.61,High,3,Machine Operator,Manufacturing
+21.52,Medium,1,Software Engineer,IT
+1.55,Low,1,SEO Specialist,Marketing
+-10.5,Medium,1,Machine Operator,Manufacturing
+1.5,Low,2,Teacher,Education
+26.89,Medium,2,DevOps Engineer,IT
+5.25,High,3,Content Creator,Marketing
+19.25,Medium,2,Supervisor,Manufacturing
+-15.89,Medium,1,Accountant,Finance
+19.71,Low,3,Accountant,Finance
+36.41,Medium,3,Software Engineer,IT
+1.29,High,3,Auditor,Finance
+-2.72,Low,2,Store Manager,Retail
+-6.79,Medium,2,Investment Analyst,Finance
+23.89,Low,2,Doctor,Healthcare
+-1,High,1,Teacher,Education
+20.65,Low,3,Auditor,Finance
+29.98,High,1,Accountant,Finance
+30.65,High,3,SEO Specialist,Marketing
+-0.49,High,3,SEO Specialist,Marketing
+3.71,Medium,1,Investment Analyst,Finance
+2.94,Low,1,Cashier,Retail
+7.58,Medium,2,Supervisor,Manufacturing
+5.19,High,2,Doctor,Healthcare
+13.93,Medium,3,Teacher,Education
+-13.99,Low,2,Professor,Education
+-15.39,Medium,1,Investment Analyst,Finance
+-11.87,Low,3,Content Creator,Marketing
+31.48,Medium,1,Professor,Education
+-19.62,High,1,Quality Inspector,Manufacturing
+-10.2,High,2,Technician,Healthcare
+7,Low,2,Accountant,Finance
+9.55,Low,3,Software Engineer,IT
+-10.32,Low,2,Store Manager,Retail
+-11.05,Low,1,Data Analyst,IT
+-9.72,Medium,1,Data Analyst,IT
+38.56,Medium,3,Quality Inspector,Manufacturing
+18.89,Medium,1,Store Manager,Retail
+3.82,Medium,1,Digital Marketer,Marketing
+39.39,Medium,1,Content Creator,Marketing
+38.64,Medium,1,Data Analyst,IT
+26.08,High,3,Digital Marketer,Marketing
+-7.91,Medium,3,Cashier,Retail
+11.42,Medium,3,Data Analyst,IT
+-2.36,Low,2,DevOps Engineer,IT
+-12.44,High,3,Technician,Healthcare
+20.59,Low,3,SEO Specialist,Marketing
+-19.92,Low,3,Store Manager,Retail
+21.54,High,2,Content Creator,Marketing
+-16.4,Low,1,Software Engineer,IT
+-13.19,Medium,1,Nurse,Healthcare
+-18.33,Low,1,Nurse,Healthcare
+5.58,Low,1,Data Analyst,IT
+3.87,Low,3,Cashier,Retail
+10.02,High,3,Professor,Education
+28.01,Medium,1,Auditor,Finance
+27.09,Medium,2,DevOps Engineer,IT
+36.76,Low,3,Professor,Education
+35.46,High,1,Investment Analyst,Finance
+30.24,Medium,3,Teacher,Education
+9.94,High,3,Accountant,Finance
+26.79,Medium,3,Investment Analyst,Finance
+13.26,Medium,1,Supervisor,Manufacturing
+33.93,High,3,Doctor,Healthcare
+-6.46,High,1,Digital Marketer,Marketing
+-9.39,Medium,3,DevOps Engineer,IT
+-16.05,High,1,Store Manager,Retail
+-1.66,Medium,3,Data Analyst,IT
+21.68,High,3,Nurse,Healthcare
+14.36,High,1,Accountant,Finance
+-14.45,Medium,2,Software Engineer,IT
+6.58,Low,2,DevOps Engineer,IT
+-3.06,Medium,2,Nurse,Healthcare
+29.95,Low,2,Software Engineer,IT
+35.95,High,2,Quality Inspector,Manufacturing
+-10.76,Low,3,Supervisor,Manufacturing
+-8.6,Low,2,Administrator,Education
+-18.74,Medium,2,Store Manager,Retail
+-0.12,Medium,2,Investment Analyst,Finance
+4.74,High,3,Software Engineer,IT
+0.74,Low,2,DevOps Engineer,IT
+7.1,High,1,Supervisor,Manufacturing
+16.84,High,2,Auditor,Finance
+-11.88,High,1,Supervisor,Manufacturing
+14.9,High,1,Accountant,Finance
+-10.24,Low,2,Software Engineer,IT
+32.31,Low,2,SEO Specialist,Marketing
+13.95,High,1,Nurse,Healthcare
+13.5,Medium,1,Technician,Healthcare
+29.71,High,3,Data Analyst,IT
+20.71,Low,1,Supervisor,Manufacturing
+8.17,Low,2,Accountant,Finance
+28.58,Medium,3,Data Analyst,IT
+-12.07,Low,1,Software Engineer,IT
+2.99,High,3,Professor,Education
+29.58,Low,1,Supervisor,Manufacturing
+17.89,Medium,1,Sales Associate,Retail
+14.3,Medium,3,SEO Specialist,Marketing
+-3,Low,3,Nurse,Healthcare
+-8.93,Medium,1,Supervisor,Manufacturing
+9,High,3,Nurse,Healthcare
+-15.73,Low,1,Cashier,Retail
+-13.19,High,1,Nurse,Healthcare
+11.49,High,1,Sales Associate,Retail
+-2.2,High,2,SEO Specialist,Marketing
+11.11,Medium,1,Software Engineer,IT
+-17.18,High,1,Cashier,Retail
+-9.81,High,1,Cashier,Retail
+14.78,High,2,DevOps Engineer,IT
+-13.11,High,3,Technician,Healthcare
+27.85,Medium,2,Supervisor,Manufacturing
+-0.5,High,2,Doctor,Healthcare
+38.69,High,2,Teacher,Education
+28.25,High,2,Supervisor,Manufacturing
+7.58,Low,3,Cashier,Retail
+17.97,Medium,3,DevOps Engineer,IT
+32.78,Medium,2,Doctor,Healthcare
+-1.83,Low,1,Content Creator,Marketing
+-5.37,Medium,1,Software Engineer,IT
+-18.49,Low,2,Software Engineer,IT
+4.74,Medium,2,Machine Operator,Manufacturing
+34.72,High,2,Machine Operator,Manufacturing
+9.77,Medium,3,SEO Specialist,Marketing
+14.43,Low,1,Machine Operator,Manufacturing
+11.28,High,2,Store Manager,Retail
+14.63,Low,3,Auditor,Finance
+24.99,Low,3,Administrator,Education
+-8.08,High,2,Nurse,Healthcare
+-15.96,Low,3,Software Engineer,IT
+14.74,Low,3,Content Creator,Marketing
+27.92,High,2,Sales Associate,Retail
+7.51,Low,2,Investment Analyst,Finance
+39.82,Medium,3,Quality Inspector,Manufacturing
+-6.14,Medium,3,SEO Specialist,Marketing
+-7.43,High,2,DevOps Engineer,IT
+25.6,Low,3,Software Engineer,IT
+2.44,High,3,Doctor,Healthcare
+3.61,Low,3,Professor,Education
+17.92,High,3,Auditor,Finance
+24.71,High,3,Teacher,Education
+33.82,High,3,Content Creator,Marketing
+34.19,High,3,SEO Specialist,Marketing
+9.14,Low,1,Doctor,Healthcare
+-11.2,High,2,SEO Specialist,Marketing
+10.03,High,3,Quality Inspector,Manufacturing
+-11.76,Low,1,Auditor,Finance
+-1.22,High,2,Data Analyst,IT
+18.81,Medium,1,Cashier,Retail
+37.57,High,3,DevOps Engineer,IT
+30.19,Low,2,Data Analyst,IT
+8.63,High,3,Accountant,Finance
+4.13,Low,2,Content Creator,Marketing
+-13.24,Medium,3,Machine Operator,Manufacturing
+0.99,High,1,Technician,Healthcare
+-2.1,Low,1,Administrator,Education
+-16.63,High,3,Administrator,Education
+7.76,High,1,Auditor,Finance
+7.08,Medium,3,Store Manager,Retail
+18.92,High,1,Nurse,Healthcare
+10.77,High,3,Content Creator,Marketing
+-4.42,Low,1,DevOps Engineer,IT
+-19.99,Medium,2,Professor,Education
+-15.94,Low,3,Store Manager,Retail
+-5.47,Medium,3,Accountant,Finance
+-17.86,Medium,2,Teacher,Education
+-17.66,Low,2,Doctor,Healthcare
+28.9,Low,2,Doctor,Healthcare
+7.64,Medium,2,Professor,Education
+-5.08,Low,1,Auditor,Finance
+-5.91,High,2,SEO Specialist,Marketing
+37.08,High,2,Nurse,Healthcare
+-6.56,Medium,3,Teacher,Education
+30.4,Medium,1,Administrator,Education
+-12.65,High,1,Quality Inspector,Manufacturing
+31.88,High,3,Digital Marketer,Marketing
+-11.66,Low,3,Supervisor,Manufacturing
+10.15,High,1,Professor,Education
+32.7,Medium,1,SEO Specialist,Marketing
+-1.38,Low,3,DevOps Engineer,IT
+12.82,Low,1,Administrator,Education
+-3.56,High,1,Machine Operator,Manufacturing
+31.18,Medium,3,Store Manager,Retail
+17.21,High,1,Sales Associate,Retail
+18,High,1,Doctor,Healthcare
+28.5,High,3,Digital Marketer,Marketing
+35.58,Medium,3,Sales Associate,Retail
+5.56,High,1,Cashier,Retail
+29.44,High,1,Machine Operator,Manufacturing
+0.58,Low,1,DevOps Engineer,IT
+-14.78,Medium,3,Data Analyst,IT
+30.94,Medium,2,SEO Specialist,Marketing
+14.89,High,1,Administrator,Education
+-15.14,Medium,3,Supervisor,Manufacturing
+2.32,High,1,Teacher,Education
+14.99,Medium,2,Technician,Healthcare
+-7.01,Low,3,Software Engineer,IT
+37.69,High,3,Auditor,Finance
+14.14,Low,3,Accountant,Finance
+1.8,High,3,DevOps Engineer,IT
+24.69,Medium,1,DevOps Engineer,IT
+7.02,High,2,Nurse,Healthcare
+-6.85,Low,3,Machine Operator,Manufacturing
+-7.04,Low,1,Investment Analyst,Finance
+-2.02,Low,3,SEO Specialist,Marketing
+-7.64,Medium,1,Professor,Education
+-11.7,High,1,SEO Specialist,Marketing
+22.05,Low,3,Content Creator,Marketing
+-15.89,Low,1,Data Analyst,IT
+15.84,High,1,Investment Analyst,Finance
+31.08,Medium,2,Administrator,Education
+-10.07,Medium,2,Nurse,Healthcare
+11.08,Medium,2,Teacher,Education
+37.19,Medium,1,Supervisor,Manufacturing
+-16.83,Medium,3,Content Creator,Marketing
+16.03,Low,2,Content Creator,Marketing
+-12.55,Low,1,DevOps Engineer,IT
+20,High,2,Accountant,Finance
+23.68,Medium,2,Data Analyst,IT
+6.26,High,2,Quality Inspector,Manufacturing
+-2.73,Low,3,DevOps Engineer,IT
+-19.28,High,2,Data Analyst,IT
+0.24,Low,2,Data Analyst,IT
+25.01,High,3,Quality Inspector,Manufacturing
+-16.28,Medium,1,Professor,Education
+2.97,Medium,3,Quality Inspector,Manufacturing
+3.6,Low,2,Investment Analyst,Finance
+-14.03,High,3,Software Engineer,IT
+11,Low,2,Digital Marketer,Marketing
+-2.6,Medium,2,Content Creator,Marketing
+-9.69,Low,3,Supervisor,Manufacturing
+31.12,Medium,1,Teacher,Education
+31.64,Medium,3,SEO Specialist,Marketing
+-17.89,Low,3,Teacher,Education
+23.15,Medium,3,Digital Marketer,Marketing
+25.62,Medium,2,Machine Operator,Manufacturing
+-7.46,Medium,1,Quality Inspector,Manufacturing
+-11.12,Low,3,Supervisor,Manufacturing
+39.15,High,3,DevOps Engineer,IT
+-17.76,Low,1,Digital Marketer,Marketing
+-12.76,Medium,2,Accountant,Finance
+28.78,High,3,Teacher,Education
+17.65,Medium,2,Cashier,Retail
+3.95,High,3,Doctor,Healthcare
+23.06,Medium,3,Sales Associate,Retail
+36.86,High,3,Digital Marketer,Marketing
+24.54,High,3,Data Analyst,IT
+19.82,Medium,2,Accountant,Finance
+-10.9,Low,3,Data Analyst,IT
+15.12,Low,2,DevOps Engineer,IT
+1.58,High,1,SEO Specialist,Marketing
+-2.3,Medium,3,Store Manager,Retail
+39.81,Medium,3,Professor,Education
+-6.76,Medium,3,Investment Analyst,Finance
+-2.55,Low,3,Data Analyst,IT
+-9.46,Low,3,Investment Analyst,Finance
+-19.43,Medium,1,Data Analyst,IT
+7.4,Medium,2,Investment Analyst,Finance
+39.02,High,1,Supervisor,Manufacturing
+-8.94,Low,3,Cashier,Retail
+8.06,High,2,Quality Inspector,Manufacturing
+25.71,High,1,Professor,Education
+-4.95,Low,2,Software Engineer,IT
+35.61,Medium,1,Digital Marketer,Marketing
+8.33,High,2,Software Engineer,IT
+15.26,High,3,Sales Associate,Retail
+6.37,Low,1,Quality Inspector,Manufacturing
+-1.81,Medium,3,Supervisor,Manufacturing
+34.58,Medium,1,Software Engineer,IT
+14.21,Low,3,Professor,Education
+12.05,Medium,1,Cashier,Retail
+12.29,Low,3,Sales Associate,Retail
+31.2,High,3,Accountant,Finance
+39.42,Low,2,Auditor,Finance
+0.82,High,2,Software Engineer,IT
+27.8,High,1,Professor,Education
+10.27,Low,3,Software Engineer,IT
+38.02,Low,1,SEO Specialist,Marketing
+23.08,Low,3,Auditor,Finance
+14.87,Medium,2,Digital Marketer,Marketing
+10.84,Medium,3,Accountant,Finance
+11.57,High,3,Professor,Education
+1.21,Medium,1,Technician,Healthcare
+4.67,High,1,Teacher,Education
+4.31,Medium,1,Administrator,Education
+-3.3,Low,3,Machine Operator,Manufacturing
+-6.94,Medium,3,SEO Specialist,Marketing
+-4.76,Low,3,Teacher,Education
+23.34,Low,1,Auditor,Finance
+38.59,Low,2,Technician,Healthcare
+1.52,Medium,3,Auditor,Finance
+18.67,High,3,Administrator,Education
+-6.45,High,2,Teacher,Education
+28.97,High,1,Auditor,Finance
+14.14,Medium,3,Technician,Healthcare
+-19.88,High,2,Doctor,Healthcare
+11.12,Low,1,Content Creator,Marketing
+19.15,Medium,3,Administrator,Education
+7.3,Low,2,Auditor,Finance
+28.48,High,1,Accountant,Finance
+25.89,High,2,SEO Specialist,Marketing
+31.97,High,1,Machine Operator,Manufacturing
+27.7,High,3,Administrator,Education
+11.69,High,1,Cashier,Retail
+24.54,Medium,3,Doctor,Healthcare
+3.2,Medium,1,Store Manager,Retail
+24.16,Medium,2,Digital Marketer,Marketing
+35.84,Low,3,Quality Inspector,Manufacturing
+38.47,Low,1,Supervisor,Manufacturing
+32.76,Low,3,DevOps Engineer,IT
+15.3,Medium,2,Content Creator,Marketing
+-16.69,Low,3,Nurse,Healthcare
+-1.3,High,1,Sales Associate,Retail
+20.95,Medium,3,Supervisor,Manufacturing
+19.33,High,2,SEO Specialist,Marketing
+6.94,Low,3,Technician,Healthcare
+14.37,High,3,Data Analyst,IT
+13.03,High,3,Doctor,Healthcare
+25.6,Low,2,Cashier,Retail
+14.95,High,3,Store Manager,Retail
+-16.58,High,2,Sales Associate,Retail
+39.9,High,3,Investment Analyst,Finance
+17.54,High,1,Investment Analyst,Finance
+1.15,Low,1,Professor,Education
+-15.36,Low,2,Technician,Healthcare
+-0.66,High,2,Teacher,Education
+9.83,Low,3,Data Analyst,IT
+-18.02,Low,3,Digital Marketer,Marketing
+9.66,High,1,Content Creator,Marketing
+-6.66,High,1,Digital Marketer,Marketing
+15.62,Low,3,Professor,Education
+39.05,High,3,Cashier,Retail
+-4.06,Low,3,Auditor,Finance
+-6.61,Medium,3,Administrator,Education
+-8.7,Medium,1,Quality Inspector,Manufacturing
+10.8,Medium,3,Teacher,Education
+-14.14,Medium,3,Technician,Healthcare
+19.35,Medium,1,Supervisor,Manufacturing
+-13.83,Low,2,Teacher,Education
+-10.18,High,1,Doctor,Healthcare
